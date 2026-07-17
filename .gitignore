@@ -1,1 +1,11 @@
 .venv/
+cnn-training/data-gen.py
+cnn-training/train.py
+
+
+#  data
+cnn-training/test/
+cnn-training/train/
+cnn-training/validation/
+
+cnn-training/yolo_dataset/
